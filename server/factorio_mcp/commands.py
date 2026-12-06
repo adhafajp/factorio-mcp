@@ -37,6 +37,15 @@ ALLOWED_SUBS: frozenset[str] = frozenset(
         "job_result",
         "job_cancel",
         "job_status",
+        "evolution",
+        "find_patches",
+        "find_storage",
+        "power_headroom",
+        "circuits",
+        "fluids",
+        "bottleneck",
+        "exec_summary",
+        "ping_chat",
     }
 )
 
